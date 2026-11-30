@@ -1,0 +1,45 @@
+WARNING: Logging before InitGoogle() is written to STDERR
+W0000 00:00:1796025995.824298    3271 call_with_core_dump_protection_impl.cc:386] madvise(MADV_NOHUGEPAGE) failed on altstack: Invalid argument [22]
+W0000 00:00:1796025995.824545    3272 call_with_core_dump_protection_impl.cc:386] madvise(MADV_NOHUGEPAGE) failed on altstack: Invalid argument [22]
+W0000 00:00:1796025995.824633    3273 call_with_core_dump_protection_impl.cc:386] madvise(MADV_NOHUGEPAGE) failed on altstack: Invalid argument [22]
+INFO: [environment.cc:36] Creating LiteRT environment with options
+INFO: [accelerator_registry.cc:54] RegisterAccelerator: ptr=0x7fff24003410, name=CpuAccelerator
+INFO: [cpu_registry.cc:75] XNNPACK CPU accelerator registered.
+INFO: [compiled_model.cc:1022] Flatbuffer model initialized directly from incoming litert model.
+INFO: Created TensorFlow Lite XNNPACK delegate for CPU.
+INFO: [environment.cc:36] Creating LiteRT environment with options
+INFO: [accelerator_registry.cc:54] RegisterAccelerator: ptr=0x7fff20033210, name=CpuAccelerator
+INFO: [cpu_registry.cc:75] XNNPACK CPU accelerator registered.
+INFO: [compiled_model.cc:1022] Flatbuffer model initialized directly from incoming litert model.
+W0000 00:00:1796025995.842176    3274 call_with_core_dump_protection_impl.cc:386] madvise(MADV_NOHUGEPAGE) failed on altstack: Invalid argument [22]
+W0000 00:00:1796025995.849943    3273 inference_runner_litert.cc:1433] Input tensor memory is not aligned according to LiteRt's memory alignment requirements. Reallocating memory and copying data.
+W0000 00:00:1796025995.919710    3272 landmark_projection_calculator.cc:81] Using NORM_RECT without IMAGE_DIMENSIONS is only supported for the square ROI. Provide IMAGE_DIMENSIONS or use PROJECTION_MATRIX.
+INFO: [accelerator_registry.cc:43] DestroyAccelerator: ptr=0x7fff24003410, name=CpuAccelerator
+INFO: [accelerator_registry.cc:43] DestroyAccelerator: ptr=0x7fff20033210, name=CpuAccelerator
+Wczytywanie zdjęcia...
+Rozmiar: 640 x 480
+Wynik detekcji:
+HandLandmarkerResult(handedness=[[Category(index=1, score=0.9090842604637146, display_name='Left', category_name='Left')]], hand_landmarks=[[NormalizedLandmark(x=0.7902188301086426, y=0.7789638042449951, z=3.206857570603461e-07, visibility=None, presence=None, name=None), NormalizedLandmark(x=0.7247280478477478, y=0.7730283141136169, z=-0.03759090602397919, visibility=None, presence=None, name=None), NormalizedLandmark(x=0.671390950679779, y=0.7221934199333191, z=-0.06018400192260742, visibility=None, presence=None, name=None), NormalizedLandmark(x=0.6412758231163025, y=0.6602830290794373, z=-0.07834411412477493, visibility=None, presence=None, name=None), NormalizedLandmark(x=0.6098306775093079, y=0.6122307777404785, z=-0.09644252061843872, visibility=None, presence=None, name=None), NormalizedLandmark(x=0.708331286907196, y=0.5969226956367493, z=-0.051304709166288376, visibility=None, presence=None, name=None), NormalizedLandmark(x=0.6756920218467712, y=0.5079731345176697, z=-0.07920006662607193, visibility=None, presence=None, name=None), NormalizedLandmark(x=0.6560216546058655, y=0.4474486708641052, z=-0.09911555051803589, visibility=None, presence=None, name=None), NormalizedLandmark(x=0.6425030827522278, y=0.3952236771583557, z=-0.11370030045509338, visibility=None, presence=None, name=None), NormalizedLandmark(x=0.7467973232269287, y=0.5739864110946655, z=-0.050025299191474915, visibility=None, presence=None, name=None), NormalizedLandmark(x=0.7233702540397644, y=0.47081705927848816, z=-0.07659023255109787, visibility=None, presence=None, name=None), NormalizedLandmark(x=0.7101268768310547, y=0.4050702452659607, z=-0.09516362845897675, visibility=None, presence=None, name=None), NormalizedLandmark(x=0.7029566764831543, y=0.3487699627876282, z=-0.10848460346460342, visibility=None, presence=None, name=None), NormalizedLandmark(x=0.7878965735435486, y=0.5762200355529785, z=-0.05229261890053749, visibility=None, presence=None, name=None), NormalizedLandmark(x=0.7781597971916199, y=0.4747052788734436, z=-0.08073626458644867, visibility=None, presence=None, name=None), NormalizedLandmark(x=0.7713729739189148, y=0.4108782410621643, z=-0.10068920999765396, visibility=None, presence=None, name=None), NormalizedLandmark(x=0.7671104669570923, y=0.35712873935699463, z=-0.1134994700551033, visibility=None, presence=None, name=None), NormalizedLandmark(x=0.8308883309364319, y=0.5959848761558533, z=-0.05696119740605354, visibility=None, presence=None, name=None), NormalizedLandmark(x=0.8526598811149597, y=0.5195165872573853, z=-0.08236982673406601, visibility=None, presence=None, name=None), NormalizedLandmark(x=0.8643802404403687, y=0.46908140182495117, z=-0.09776414185762405, visibility=None, presence=None, name=None), NormalizedLandmark(x=0.8720602989196777, y=0.4225565195083618, z=-0.10794281959533691, visibility=None, presence=None, name=None)]], hand_world_landmarks=[[Landmark(x=0.01541308406740427, y=0.08106715977191925, z=0.027490131556987762, visibility=None, presence=None, name=None), Landmark(x=-0.015506241470575333, y=0.07031159102916718, z=0.012497472576797009, visibility=None, presence=None, name=None), Landmark(x=-0.03477894514799118, y=0.05197196081280708, z=-0.001607358455657959, visibility=None, presence=None, name=None), Landmark(x=-0.05154665559530258, y=0.027654225006699562, z=-0.0144243985414505, visibility=None, presence=None, name=None), Landmark(x=-0.07004234939813614, y=0.006519618444144726, z=-0.02517317235469818, visibility=None, presence=None, name=None), Landmark(x=-0.027983805164694786, y=0.002972210291773081, z=0.0006202757358551025, visibility=None, presence=None, name=None), Landmark(x=-0.0367780476808548, y=-0.024087335914373398, z=-0.0077150315046310425, visibility=None, presence=None, name=None), Landmark(x=-0.044879380613565445, y=-0.043821416795253754, z=-0.021981878206133842, visibility=None, presence=None, name=None), Landmark(x=-0.05702819302678108, y=-0.06118959188461304, z=-0.048161350190639496, visibility=None, presence=None, name=None), Landmark(x=-0.005295853596180677, y=-0.004110565409064293, z=0.004260659217834473, visibility=None, presence=None, name=None), Landmark(x=-0.01209469698369503, y=-0.0435577929019928, z=-0.006512179970741272, visibility=None, presence=None, name=None), Landmark(x=-0.023921718820929527, y=-0.06661530584096909, z=-0.027184180915355682, visibility=None, presence=None, name=None), Landmark(x=-0.03668857738375664, y=-0.08993414789438248, z=-0.0518089234828949, visibility=None, presence=None, name=None), Landmark(x=0.017999250441789627, y=-0.005091098602861166, z=-0.0014096647500991821, visibility=None, presence=None, name=None), Landmark(x=0.010998441837728024, y=-0.03741642087697983, z=-0.0111551433801651, visibility=None, presence=None, name=None), Landmark(x=0.003993989899754524, y=-0.0625840276479721, z=-0.03019431233406067, visibility=None, presence=None, name=None), Landmark(x=-0.0025900639593601227, y=-0.08264002203941345, z=-0.05031856149435043, visibility=None, presence=None, name=None), Landmark(x=0.030857989564538002, y=0.008943992666900158, z=-0.00195467472076416, visibility=None, presence=None, name=None), Landmark(x=0.04448864981532097, y=-0.01949576660990715, z=-0.006572026759386063, visibility=None, presence=None, name=None), Landmark(x=0.05165980011224747, y=-0.04043282940983772, z=-0.020604580640792847, visibility=None, presence=None, name=None), Landmark(x=0.05125569924712181, y=-0.056222736835479736, z=-0.033547572791576385, visibility=None, presence=None, name=None)]])
+
+Wykryto dłoń!
+ 0: x=0.7902, y=0.7790, z=0.0000
+ 1: x=0.7247, y=0.7730, z=-0.0376
+ 2: x=0.6714, y=0.7222, z=-0.0602
+ 3: x=0.6413, y=0.6603, z=-0.0783
+ 4: x=0.6098, y=0.6122, z=-0.0964
+ 5: x=0.7083, y=0.5969, z=-0.0513
+ 6: x=0.6757, y=0.5080, z=-0.0792
+ 7: x=0.6560, y=0.4474, z=-0.0991
+ 8: x=0.6425, y=0.3952, z=-0.1137
+ 9: x=0.7468, y=0.5740, z=-0.0500
+10: x=0.7234, y=0.4708, z=-0.0766
+11: x=0.7101, y=0.4051, z=-0.0952
+12: x=0.7030, y=0.3488, z=-0.1085
+13: x=0.7879, y=0.5762, z=-0.0523
+14: x=0.7782, y=0.4747, z=-0.0807
+15: x=0.7714, y=0.4109, z=-0.1007
+16: x=0.7671, y=0.3571, z=-0.1135
+17: x=0.8309, y=0.5960, z=-0.0570
+18: x=0.8527, y=0.5195, z=-0.0824
+19: x=0.8644, y=0.4691, z=-0.0978
+20: x=0.8721, y=0.4226, z=-0.1079
