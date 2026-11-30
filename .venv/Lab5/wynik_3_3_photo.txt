@@ -1,0 +1,11 @@
+Wczytywanie zdjecia: photo.jpg
+Rozmiar: 640 x 480
+Wykryto dlon!
+
+[podpowiedz y] wskazujacy: True, srodkowy: True
+kciuk: True, wskazujacy: True, srodkowy: True, serdeczny: True, maly: True
+
+1. Palec wskazujacy jest wyprostowany
+2. Palec srodkowy jest wyprostowany
+3. To nie jest gest victory
+4. Nie rozpoznano gestu kciuka

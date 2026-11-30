@@ -1,0 +1,11 @@
+Wczytywanie zdjecia: Kamera/victory.jpg
+Rozmiar: 2592 x 1944
+Wykryto dlon!
+
+[podpowiedz y] wskazujacy: True, srodkowy: True
+kciuk: False, wskazujacy: True, srodkowy: True, serdeczny: False, maly: False
+
+1. Palec wskazujacy jest wyprostowany
+2. Palec srodkowy jest wyprostowany
+3. Rozpoznano gest VICTORY (V)
+4. Nie rozpoznano gestu kciuka

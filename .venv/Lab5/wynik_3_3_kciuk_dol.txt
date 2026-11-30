@@ -1,0 +1,11 @@
+Wczytywanie zdjecia: Kamera/kciuk_dol.jpg
+Rozmiar: 2592 x 1944
+Wykryto dlon!
+
+[podpowiedz y] wskazujacy: False, srodkowy: False
+kciuk: True, wskazujacy: False, srodkowy: False, serdeczny: False, maly: False
+
+1. Palec wskazujacy jest zgiety
+2. Palec srodkowy jest zgiety
+3. To nie jest gest victory
+4. Kciuk w dol - NIE OK
