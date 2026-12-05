@@ -1,6 +1,6 @@
 # Sztuczna inteligencja w systemach wbudowanych
 
-Laboratoria 1–4 na Raspberry Pi.
+Laboratoria 1–6 na Raspberry Pi.
 
 Autorzy: inż. Karol Fabianek, inż. Adrian Drost, inż Paweł Fortuna
 
@@ -10,3 +10,5 @@ Autorzy: inż. Karol Fabianek, inż. Adrian Drost, inż Paweł Fortuna
 | [Lab2](.venv/Lab2) | VS Code, Git i GitHub |
 | [Lab3](.venv/Lab3) | Python, GPIO, serwo SG90 |
 | [Lab4](.venv/Lab4) | Czujniki I²C: MPU-6050, VL53L0X |
+| [Lab5](.venv/Lab5) | Kamera, Picamera2, MediaPipe: Hand Landmarker i Gesture Recognizer |
+| [Lab6](.venv/Lab6) | MediaPipe: klasyfikacja obrazu i detekcja obiektów |
