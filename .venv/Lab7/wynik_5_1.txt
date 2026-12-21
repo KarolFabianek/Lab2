@@ -1,0 +1,5 @@
+$ python yolo_live.py
+Detekcja YOLO uruchomiona. Nacisnij 'q' w oknie lub Ctrl+C, aby zakonczyc.
+
+Program przerwany przez Ctrl+C.
+Koniec programu.
