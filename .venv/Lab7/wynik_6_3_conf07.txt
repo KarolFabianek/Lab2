@@ -1,0 +1,13 @@
+$ python Zadanie6_3.py 0.7
+Warunkowy confidence: person uwzgledniany gdy conf >= 0.70. Nacisnij 'q' w oknie lub Ctrl+C, aby zakonczyc.
+[22:04:13] conf >= 0.70: liczba osob 1 | uwzglednione: 0.82 | odrzucone: 0.54
+[22:04:14] conf >= 0.70: liczba osob 1 | uwzglednione: 0.82 | odrzucone: 0.54
+[22:04:15] conf >= 0.70: liczba osob 0 | uwzglednione: - | odrzucone: 0.48
+[22:04:16] conf >= 0.70: liczba osob 0 | uwzglednione: - | odrzucone: 0.48
+[22:04:17] conf >= 0.70: liczba osob 0 | uwzglednione: - | odrzucone: 0.33
+[22:04:18] conf >= 0.70: liczba osob 0 | uwzglednione: - | odrzucone: 0.33
+[22:04:19] conf >= 0.70: liczba osob 3 | uwzglednione: 0.88, 0.81, 0.76 | odrzucone: 0.57
+[22:04:20] conf >= 0.70: liczba osob 3 | uwzglednione: 0.88, 0.81, 0.76 | odrzucone: 0.57
+
+Program przerwany przez Ctrl+C.
+Koniec programu.
