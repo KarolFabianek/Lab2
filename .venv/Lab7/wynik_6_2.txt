@@ -1,0 +1,10 @@
+$ python Zadanie6_2.py
+Licznik osob uruchomiony. Nacisnij 'q' w oknie lub Ctrl+C, aby zakonczyc.
+[22:04:41] Liczba osob: 0
+[22:04:45] Liczba osob: 1
+[22:04:48] Liczba osob: 2
+[22:04:51] Liczba osob: 4
+[22:04:54] Liczba osob: 0
+
+Program przerwany przez Ctrl+C.
+Koniec programu.
