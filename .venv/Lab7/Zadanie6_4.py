@@ -1,7 +1,7 @@
 # Zadanie 6.4 - detekcja wybranego obiektu.
 # Komunikat "OBJECT DETECTED" pojawia sie tylko wtedy, gdy w kadrze jest wybrany
 # przedmiot (klasa ze zbioru COCO).
-# Wybrany obiekt: rower - klasa "bicycle".
+# Wybrany obiekt: kubek - klasa "cup" (jeden z przedmiotow podanych w instrukcji).
 # Inny obiekt mozna podac jako argument, np.:  python Zadanie6_4.py bottle
 from picamera2 import Picamera2
 from ultralytics import YOLO
@@ -9,7 +9,7 @@ import cv2
 import sys
 import time
 
-CEL = sys.argv[1] if len(sys.argv) > 1 else "bicycle"
+CEL = sys.argv[1] if len(sys.argv) > 1 else "cup"
 CONF = 0.5          # prog jak w programie yolo_live.py
 CO_ILE_S = 1.0
 
