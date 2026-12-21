@@ -1,0 +1,9 @@
+$ python Zadanie6_4.py
+Szukany obiekt: bicycle (conf >= 0.5). Nacisnij 'q' w oknie lub Ctrl+C, aby zakonczyc.
+[22:18:57] OBJECT DETECTED: bicycle (confidence: 0.89)
+[22:18:59] OBJECT DETECTED: bicycle (confidence: 0.89)
+[22:19:00] OBJECT DETECTED: bicycle (confidence: 0.89)
+[22:19:01] OBJECT DETECTED: bicycle (confidence: 0.89)
+
+Program przerwany przez Ctrl+C.
+Koniec programu.
