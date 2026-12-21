@@ -1,0 +1,27 @@
+$ python yolo_image2.py motorcycle.jpg
+image 1/1 motorcycle.jpg: 512x640 1 motorcycle, 588.8ms
+Speed: 114.4ms preprocess, 588.8ms inference, 11.5ms postprocess per image at shape (1, 3, 512, 640)
+Plik: motorcycle.jpg, liczba wykrytych obiektow: 1
+Obiekt: motorcycle, confidence: 0.88
+
+$ python yolo_image2.py bicycle1.jpg
+image 1/1 bicycle1.jpg: 640x640 1 bicycle, 687.3ms
+Speed: 135.4ms preprocess, 687.3ms inference, 21.3ms postprocess per image at shape (1, 3, 640, 640)
+Plik: bicycle1.jpg, liczba wykrytych obiektow: 1
+Obiekt: bicycle, confidence: 0.95
+
+$ python yolo_image2.py bicycle2.jpg
+image 1/1 bicycle2.jpg: 448x640 5 bicycles, 4 persons, 1 motorcycle, 566.8ms
+Speed: 134.6ms preprocess, 566.8ms inference, 17.1ms postprocess per image at shape (1, 3, 448, 640)
+Plik: bicycle2.jpg, liczba wykrytych obiektow: 10
+Obiekt: bicycle, confidence: 0.81
+Obiekt: person, confidence: 0.78
+Obiekt: person, confidence: 0.77
+Obiekt: person, confidence: 0.75
+Obiekt: person, confidence: 0.74
+Obiekt: bicycle, confidence: 0.74
+Obiekt: bicycle, confidence: 0.49
+Obiekt: bicycle, confidence: 0.47
+Obiekt: motorcycle, confidence: 0.47
+Obiekt: bicycle, confidence: 0.35
+
